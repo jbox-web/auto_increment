@@ -18,7 +18,7 @@ bin/rspec spec/lib/auto_increment/incrementor_spec.rb:15 # run a single example 
 bin/rubocop                            # lint (RuboCop + performance/rake/rspec plugins)
 bin/rubocop -A                         # lint with autocorrect
 bundle exec appraisal install          # regenerate gemfiles/ lockfiles from Appraisals
-BUNDLE_GEMFILE=gemfiles/rails_8.0.gemfile bin/rspec  # run against a specific Rails version
+BUNDLE_GEMFILE=gemfiles/rails_8.1.gemfile bin/rspec  # run against a specific Rails version
 DATABASE_ADAPTER=postgresql bin/rspec  # run against PostgreSQL instead of SQLite
 bundle exec guard                      # watch files and re-run specs on change (Guardfile)
 ```
