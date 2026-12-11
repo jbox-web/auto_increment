@@ -28,6 +28,7 @@
 * `lock: true` no longer applies `FOR UPDATE` to an aggregate. PostgreSQL rejects
   `SELECT MAX(col) … FOR UPDATE` (`FOR UPDATE is not allowed with aggregate
   functions`), so every create raised there; the locked read now returns a row.
+* Freeze the version string so that a non-main Ractor can read it.
 
 #### Added
 
